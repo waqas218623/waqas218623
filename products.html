@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tech Online | Products</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="top-strip">
+        <span>🔥 Daily Deals on Accessories</span>
+        <span>🚀 Same Day Dispatch</span>
+      </div>
+      <div class="main-header container">
+        <a class="logo" href="index.html">Tech Online</a>
+        <div class="search-wrap">
+          <select id="categoryFilter"></select>
+          <input type="text" id="searchInput" placeholder="Search products, brands..." />
+          <button>🔍</button>
+        </div>
+        <div class="user-links">
+          <a href="index.html">Home</a>
+          <a href="#">Wishlist</a>
+          <a href="#">Cart (0)</a>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <div class="container nav-inner" id="productNav"></div>
+      </nav>
+    </header>
+
+    <main class="container products-page">
+      <aside class="sidebar">
+        <h3>Categories</h3>
+        <div class="filter-group" id="sidebarCategories"></div>
+
+        <h3>Brands</h3>
+        <div class="filter-group" id="sidebarBrands"></div>
+
+        <h3>Price</h3>
+        <div class="filter-group static-filter">
+          <label><input type="checkbox" /> Under Rs. 5,000</label>
+          <label><input type="checkbox" /> Rs. 5,000 - Rs. 20,000</label>
+          <label><input type="checkbox" /> Above Rs. 20,000</label>
+        </div>
+      </aside>
+
+      <section class="products-content">
+        <div class="products-toolbar">
+          <h1>All Products</h1>
+          <select>
+            <option>Sort by: Featured</option>
+            <option>Price: Low to High</option>
+            <option>Price: High to Low</option>
+            <option>Newest</option>
+          </select>
+        </div>
+        <div class="product-grid" id="productsGrid"></div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-grid">
+        <div>
+          <h3>Tech Online</h3>
+          <p>Premium shopping experience for your everyday gadgets.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
